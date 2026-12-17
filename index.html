@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-black text-white min-h-screen flex flex-col items-center justify-center gap-8">
+
+
+  <div class="flex gap-6 items-center">
+    <input id="numInput" type="number" placeholder="Enter your number"
+      class="bg-white text-black rounded-full px-6 py-3 w-72 outline-none text-lg">
+    <button id="sendBtn"
+      class="bg-[#4b5563] hover:bg-[#6b7280] text-white px-10 py-3 rounded-full text-lg transition">
+      Send
+    </button>
+  </div>
+
+
+  <div class="bg-[#64748b] w-[480px] py-10 rounded-2xl flex items-center justify-center gap-12">
+    <button id="minusBtn"
+      class="bg-white text-black w-20 h-20 rounded-xl text-4xl font-medium hover:bg-gray-200 transition">
+      -
+    </button>
+
+    <span id="countText" class="text-black text-6xl font-medium">0</span>
+
+    <button id="plusBtn"
+      class="bg-white text-black w-20 h-20 rounded-xl text-4xl font-medium hover:bg-gray-200 transition">
+      +
+    </button>
+  </div>
+
+
+  <div class="flex items-center gap-5 text-4xl font-medium">
+    <span>text color beriladi</span>
+    <input id="colorInput" type="color" value="#000000"
+      class="w-14 h-9 cursor-pointer bg-transparent border-none">
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
